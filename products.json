@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-01 00:07",
+"updated": "2026-12-01 00:09",
 "categories": [
 "뷰티",
 "패션의류잡화",
@@ -100,7 +100,7 @@
 "name": "스파클 생수, 무라벨, 2L, 30개",
 "price": 15980,
 "rating": 4.8,
-"reviews": 17159,
+"reviews": 17198,
 "tags": [
 "19",
 "100ml당 27원",
@@ -111,7 +111,7 @@
 "sec": [],
 "img": "https://hanyoungsu03.github.io/toss-deals/img/136042e647_720.jpg",
 "link": "https://toss.shopping/_m/rLN5jbM4",
-"seen": "2026-11-30",
+"seen": "2026-12-01",
 "free": false,
 "detailDay": "2026-11-22",
 "rv": "이 많은 양을 빠르게 배달해 주심에 정말 강사합니다~~~^^ 항상 잘 마시고 있어요^~^",
@@ -185,16 +185,18 @@
 "name": "풀무원 생수, 500ml, 20개",
 "price": 5179,
 "rating": 4.7,
-"reviews": 1873,
+"reviews": 1894,
 "tags": [
-"28",
+"41% 특가",
 "오늘출발"
 ],
 "cat": "식품",
-"sec": [],
+"sec": [
+"best"
+],
 "img": "https://hanyoungsu03.github.io/toss-deals/img/5a12e7cf85_720.jpg",
 "link": "https://toss.shopping/_m/jeWgwqnh",
-"seen": "2026-11-30"
+"seen": "2026-12-01"
 },
 {
 "id": "db43a7574e",
@@ -321,6 +323,34 @@
 "rvw": "이**"
 },
 {
+"id": "cba451103b",
+"name": "스파클 생수 무라벨, 500ml, 40병",
+"price": 6890,
+"rating": 4.8,
+"reviews": 14536,
+"tags": [
+"2",
+"100ml당 35원",
+"오늘출발",
+"베스트판매자"
+],
+"cat": "식품",
+"sec": [
+"best"
+],
+"img": "https://hanyoungsu03.github.io/toss-deals/img/cba451103b_720.jpg",
+"link": "https://toss.shopping/_m/TK6UtAIt",
+"seen": "2026-12-01",
+"off": 50,
+"orig": 12000,
+"unit": "1개당 148원",
+"free": true,
+"detailDay": "2026-11-06",
+"rv": "여기가 최저가라 사봤어요! 항상 먹던거라 똑같고 맛도 괜찮아요 ~~ 분리수거도 편해요 ㅎㅎ",
+"rvn": 5,
+"rvw": "박**"
+},
+{
 "id": "cb5ffa63f0",
 "name": "스파클 생수, 무라벨, 2L, 24개",
 "price": 11400,
@@ -387,9 +417,9 @@
 "name": "제주 맑은콩 무농약 콩나물, 300g, 1개",
 "price": 990,
 "rating": 4.7,
-"reviews": 17070,
+"reviews": 17306,
 "tags": [
-"5",
+"4",
 "무농약",
 "베스트판매자"
 ],
@@ -397,16 +427,16 @@
 "sec": [],
 "img": "https://hanyoungsu03.github.io/toss-deals/img/5d94b06605_720.jpg",
 "link": "https://toss.shopping/_m/v5cXmjFy",
-"seen": "2026-11-30"
+"seen": "2026-12-01"
 },
 {
 "id": "09860e5530",
 "name": "자연이란 유정란, 대란, 10구, 1개",
 "price": 3990,
 "rating": 4.8,
-"reviews": 9424,
+"reviews": 9526,
 "tags": [
-"10",
+"11",
 "난각번호 2",
 "베스트판매자"
 ],
@@ -414,17 +444,17 @@
 "sec": [],
 "img": "https://hanyoungsu03.github.io/toss-deals/img/09860e5530_720.jpg",
 "link": "https://toss.shopping/_m/XCQmXapC",
-"seen": "2026-11-30"
+"seen": "2026-12-01"
 },
 {
 "id": "fad1ebe7ab",
 "name": "셰프초이스 육즙가득 도톰도톰 떡갈비, 2kg, 1개",
-"price": 15900,
+"price": 20900,
 "rating": 4.8,
-"reviews": 5682,
+"reviews": 5954,
 "tags": [
-"3",
-"100g당 795원",
+"2",
+"100g당 1,045원",
 "내일도착",
 "늦으면보상"
 ],
@@ -432,24 +462,25 @@
 "sec": [],
 "img": "https://hanyoungsu03.github.io/toss-deals/img/fad1ebe7ab_720.jpg",
 "link": "https://toss.shopping/_m/rosKQWxd",
-"seen": "2026-11-30"
+"seen": "2026-12-01"
 },
 {
 "id": "afeed1f80c",
 "name": "널담 고단백 배꼽 베이글, 맛혼합, 10개",
 "price": 18900,
 "rating": 4.7,
-"reviews": 27960,
+"reviews": 28018,
 "tags": [
-"21",
-"오늘출발",
+"23",
+"내일도착",
+"늦으면보상",
 "베스트판매자"
 ],
 "cat": "식품",
 "sec": [],
 "img": "https://hanyoungsu03.github.io/toss-deals/img/afeed1f80c_720.jpg",
 "link": "https://toss.shopping/_m/TGIFEeCj",
-"seen": "2026-11-30"
+"seen": "2026-12-01"
 },
 {
 "id": "01d1516a70",
@@ -473,9 +504,9 @@
 "name": "널담 고단백 저당 네모 바게트, 5종혼합, 90g, 10개",
 "price": 16470,
 "rating": 4.6,
-"reviews": 4646,
+"reviews": 4663,
 "tags": [
-"23",
+"24",
 "10g당 183원",
 "오늘출발",
 "베스트판매자"
@@ -484,7 +515,7 @@
 "sec": [],
 "img": "https://hanyoungsu03.github.io/toss-deals/img/97b8bf3e98_720.jpg",
 "link": "https://toss.shopping/_m/RcA2bRDz",
-"seen": "2026-11-30"
+"seen": "2026-12-01"
 },
 {
 "id": "fe7887e878",
@@ -862,7 +893,7 @@
 "name": "메르헨트 퍼퓸 대용량 바디워시, 피치블라썸, 1L, 2개",
 "price": 9900,
 "rating": 4.6,
-"reviews": 3817,
+"reviews": 3828,
 "tags": [
 "14",
 "100ml당 495원",
@@ -873,7 +904,7 @@
 "sec": [],
 "img": "https://hanyoungsu03.github.io/toss-deals/img/be333c1784_720.jpg",
 "link": "https://toss.shopping/_m/hSBpVFOp",
-"seen": "2026-11-30",
+"seen": "2026-12-01",
 "rv": "향기도 좋고 촉촉해서 좋네요 배송도 빠르고 대용량을 저렴하게 샀어요~^^",
 "rvn": 5,
 "rvw": "이**"
@@ -881,20 +912,20 @@
 {
 "id": "9c464f32fe",
 "name": "메르헨트 딥 모이스춰 바세린 바디로션, 1L, 2개",
-"price": 11880,
+"price": 11900,
 "rating": 4.6,
-"reviews": 2906,
+"reviews": 2938,
 "tags": [
 "1",
-"100ml당 594원",
-"오늘출발",
-"베스트판매자"
+"100ml당 595원",
+"내일도착",
+"늦으면보상"
 ],
 "cat": "뷰티",
 "sec": [],
 "img": "https://hanyoungsu03.github.io/toss-deals/img/9c464f32fe_720.jpg",
 "link": "https://toss.shopping/_m/dhjmWCtd",
-"seen": "2026-11-30",
+"seen": "2026-12-01",
 "off": 75,
 "orig": 40000,
 "unit": "1개당 4,995원",
@@ -907,12 +938,12 @@
 {
 "id": "36a6ef542e",
 "name": "아스파시아 PDRN 수분재생 미스트, 150ml, 2개",
-"price": 9880,
+"price": 8410,
 "rating": 4.4,
-"reviews": 1938,
+"reviews": 1949,
 "tags": [
 "8",
-"10ml당 330원",
+"10ml당 281원",
 "내일도착",
 "늦으면보상"
 ],
@@ -920,14 +951,14 @@
 "sec": [],
 "img": "https://hanyoungsu03.github.io/toss-deals/img/36a6ef542e_720.jpg",
 "link": "https://toss.shopping/_m/TdfSDpzx",
-"seen": "2026-11-30"
+"seen": "2026-12-01"
 },
 {
 "id": "c24200164e",
 "name": "발 비닐, 10g, 100매입, 1팩",
 "price": 5850,
 "rating": 4.3,
-"reviews": 1454,
+"reviews": 1467,
 "tags": [
 "10",
 "오늘출발",
@@ -937,7 +968,7 @@
 "sec": [],
 "img": "https://hanyoungsu03.github.io/toss-deals/img/c24200164e_720.jpg",
 "link": "https://toss.shopping/_m/zDltvWFC",
-"seen": "2026-11-30",
+"seen": "2026-12-01",
 "rv": "꼭 필요했던건데 토스에서 아주 착한 가격으로 구입했어요. 도착하자 마자 당장 사용합니다^",
 "rvn": 20,
 "rvw": "김**"
@@ -947,7 +978,7 @@
 "name": "아이리버 코털 제거기, IYN-100, 블랙, 1개",
 "price": 9045,
 "rating": 4.7,
-"reviews": 305,
+"reviews": 306,
 "tags": [
 "9",
 "오늘출발",
@@ -958,60 +989,60 @@
 "sec": [],
 "img": "https://hanyoungsu03.github.io/toss-deals/img/83863fecd3_720.jpg",
 "link": "https://toss.shopping/_m/RWOzQio7",
-"seen": "2026-11-30"
+"seen": "2026-12-01"
 },
 {
 "id": "51da45ab22",
 "name": "팬택 파스텔 초고속 45W C to C 케이블 세트, 3개입, 색상 랜덤, 2m, 1개",
-"price": 8800,
-"rating": 4.8,
-"reviews": 1304,
+"price": 7800,
+"rating": 4.7,
+"reviews": 1321,
 "tags": [
 "1",
-"1개당 2,934원",
+"1개당 2,600원",
 "내일도착",
 "늦으면보상"
 ],
-"cat": "가구/홈데코",
+"cat": "가전/디지털",
 "sec": [],
 "img": "https://hanyoungsu03.github.io/toss-deals/img/51da45ab22_720.jpg",
 "link": "https://toss.shopping/_m/VJ40Sdj7",
-"seen": "2026-11-30"
+"seen": "2026-12-01"
 },
 {
 "id": "134e6ba445",
 "name": "사운독스 노이즈 캔슬링 무선 이어폰, Y-07, 화이트, 1개",
 "price": 19700,
 "rating": 4.6,
-"reviews": 6258,
+"reviews": 6276,
 "tags": [
 "3",
 "내일도착",
 "늦으면보상"
 ],
-"cat": "가구/홈데코",
+"cat": "가전/디지털",
 "sec": [],
 "img": "https://hanyoungsu03.github.io/toss-deals/img/134e6ba445_720.jpg",
 "link": "https://toss.shopping/_m/ZgGeEdR4",
-"seen": "2026-11-30"
+"seen": "2026-12-01"
 },
 {
 "id": "02d509ac73",
 "name": "휴플러스 무선 온열 눈마사지기, 화이트, 1개",
 "price": 44900,
 "rating": 4.6,
-"reviews": 1435,
+"reviews": 1444,
 "tags": [
 "7",
 "내일도착",
 "늦으면보상",
 "베스트판매자"
 ],
-"cat": "가구/홈데코",
+"cat": "가전/디지털",
 "sec": [],
 "img": "https://hanyoungsu03.github.io/toss-deals/img/02d509ac73_720.jpg",
 "link": "https://toss.shopping/_m/Johs9BWa",
-"seen": "2026-11-30",
+"seen": "2026-12-01",
 "rv": "휴플러스 눈 마사지기 화이트 배송굿 상품굿 입니다. 오자마자 테스트 했는데 착용감 좋고 편안해요",
 "rvn": 16,
 "rvw": "백**"
@@ -1019,20 +1050,20 @@
 {
 "id": "ba108a5428",
 "name": "한일전자 헤어 드라이기, PD H4300, 2300W, 블랙, 1개",
-"price": 18600,
+"price": 20900,
 "rating": 4.6,
-"reviews": 978,
+"reviews": 985,
 "tags": [
 "22",
 "내일도착",
 "늦으면보상",
 "베스트판매자"
 ],
-"cat": "가구/홈데코",
+"cat": "가전/디지털",
 "sec": [],
 "img": "https://hanyoungsu03.github.io/toss-deals/img/ba108a5428_720.jpg",
 "link": "https://toss.shopping/_m/RcDyVFR4",
-"seen": "2026-11-30",
+"seen": "2026-12-01",
 "off": 37,
 "orig": 27900,
 "free": true,
@@ -1045,37 +1076,37 @@
 "id": "f41b1a86ea",
 "name": "하마다 USB C타입 메탈 충전 케이블, 5개입, 1.5m, 혼합, 1세트",
 "price": 7890,
-"rating": 4.7,
-"reviews": 669,
+"rating": 4.6,
+"reviews": 674,
 "tags": [
-"12",
+"13",
 "내일도착",
 "늦으면보상",
 "베스트판매자"
 ],
-"cat": "가구/홈데코",
+"cat": "가전/디지털",
 "sec": [],
 "img": "https://hanyoungsu03.github.io/toss-deals/img/f41b1a86ea_720.jpg",
 "link": "https://toss.shopping/_m/3enOabiw",
-"seen": "2026-11-30"
+"seen": "2026-12-01"
 },
 {
 "id": "6aa15868ba",
 "name": "클라메딕 스킨온 뷰티디바이스, KOR-SKO2701W, 화이트, 1개",
-"price": 22900,
+"price": 14900,
 "rating": 4.5,
-"reviews": 735,
+"reviews": 737,
 "tags": [
 "6",
 "내일도착",
 "늦으면보상",
 "베스트판매자"
 ],
-"cat": "가구/홈데코",
+"cat": "가전/디지털",
 "sec": [],
 "img": "https://hanyoungsu03.github.io/toss-deals/img/6aa15868ba_720.jpg",
 "link": "https://toss.shopping/_m/B96RLPJD",
-"seen": "2026-11-30"
+"seen": "2026-12-01"
 },
 {
 "id": "efd152c52f",
@@ -1084,16 +1115,16 @@
 "rating": 4.4,
 "reviews": 1162,
 "tags": [
-"9",
+"10",
 "내일도착",
 "늦으면보상",
 "베스트판매자"
 ],
-"cat": "가구/홈데코",
+"cat": "가전/디지털",
 "sec": [],
 "img": "https://hanyoungsu03.github.io/toss-deals/img/efd152c52f_720.jpg",
 "link": "https://toss.shopping/_m/x969r0Bs",
-"seen": "2026-11-30",
+"seen": "2026-12-01",
 "off": 75,
 "orig": 119000,
 "free": true,
@@ -1112,26 +1143,26 @@
 "11",
 "오늘출발"
 ],
-"cat": "자동차용품",
+"cat": "가전/디지털",
 "sec": [],
 "img": "https://hanyoungsu03.github.io/toss-deals/img/187131fe37_720.jpg",
 "link": "https://toss.shopping/_m/3QP1qvys",
-"seen": "2026-11-30"
+"seen": "2026-12-01"
 },
 {
 "id": "753edfbec2",
 "name": "LED 3구 무선 터치 램프, 5개",
 "price": 6935,
 "rating": 4.2,
-"reviews": 631,
+"reviews": 635,
 "tags": [
 "3"
 ],
-"cat": "자동차용품",
+"cat": "가전/디지털",
 "sec": [],
 "img": "https://hanyoungsu03.github.io/toss-deals/img/753edfbec2_720.jpg",
 "link": "https://toss.shopping/_m/loJ6vawd",
-"seen": "2026-11-30"
+"seen": "2026-12-01"
 },
 {
 "id": "0220cb4dba",
@@ -1154,32 +1185,33 @@
 "name": "망토담요 단품, 레드, 130x80cm, 1개",
 "price": 8370,
 "rating": 4.4,
-"reviews": 203,
+"reviews": 204,
 "tags": [
-"5",
+"22",
 "지금 30일 내 최저가예요"
 ],
-"cat": "자동차용품",
+"cat": "가전/디지털",
 "sec": [],
 "img": "https://hanyoungsu03.github.io/toss-deals/img/6271d321cb_720.jpg",
 "link": "https://toss.shopping/_m/39N5dD5q",
-"seen": "2026-11-30"
+"seen": "2026-12-01"
 },
 {
 "id": "ce9eda4347",
 "name": "스프렉스 무타공 접착식 압축봉 브라켓 홀더, 투명, 6x6cm, 10개",
-"price": 4900,
+"price": 4300,
 "rating": 4.3,
-"reviews": 258,
+"reviews": 263,
 "tags": [
-"9",
-"오늘출발"
+"8",
+"내일도착",
+"늦으면보상"
 ],
-"cat": "자동차용품",
+"cat": "가전/디지털",
 "sec": [],
 "img": "https://hanyoungsu03.github.io/toss-deals/img/ce9eda4347_720.jpg",
 "link": "https://toss.shopping/_m/zf2iVuQj",
-"seen": "2026-11-30"
+"seen": "2026-12-01"
 },
 {
 "id": "e3c3e5435b",
@@ -1190,11 +1222,11 @@
 "tags": [
 "29"
 ],
-"cat": "자동차용품",
+"cat": "가전/디지털",
 "sec": [],
 "img": "https://hanyoungsu03.github.io/toss-deals/img/e3c3e5435b_720.jpg",
 "link": "https://toss.shopping/_m/f0qYLF5q",
-"seen": "2026-11-29"
+"seen": "2026-12-01"
 },
 {
 "id": "fa9be4db2a",
@@ -1320,16 +1352,16 @@
 "name": "로에드 자석 스카프 3종, 드로잉 + 시그니처 + 모카민트, 1세트",
 "price": 8900,
 "rating": 4.5,
-"reviews": 2102,
+"reviews": 2109,
 "tags": [
-"10",
+"8",
 "오늘출발"
 ],
 "cat": "패션의류잡화",
 "sec": [],
 "img": "https://hanyoungsu03.github.io/toss-deals/img/9c9b79a33f_720.jpg",
 "link": "https://toss.shopping/_m/TyG1HTKy",
-"seen": "2026-11-30",
+"seen": "2026-12-01",
 "rv": "선물 하기에 좋아 구매 가성비짱! 원단도 부드럽고 간편하게 사용하기 딱 좋음 굿 추천함",
 "rvn": 11,
 "rvw": "심**"
@@ -1339,9 +1371,9 @@
 "name": "페페 슬픈 개구리 안대 수면 세안 밴드, 1개",
 "price": 5490,
 "rating": 4.6,
-"reviews": 675,
+"reviews": 678,
 "tags": [
-"4",
+"3",
 "오늘출발",
 "베스트판매자"
 ],
@@ -1349,7 +1381,7 @@
 "sec": [],
 "img": "https://hanyoungsu03.github.io/toss-deals/img/16f5957336_720.jpg",
 "link": "https://toss.shopping/_m/bP2ilvoo",
-"seen": "2026-11-30",
+"seen": "2026-12-01",
 "off": 57,
 "orig": 10900,
 "free": true,
@@ -1363,23 +1395,24 @@
 "name": "여성 베어 니트 밴딩 삭스, 골고루, 10켤레",
 "price": 9800,
 "rating": 4.4,
-"reviews": 2341,
+"reviews": 2354,
 "tags": [
 "9",
-"오늘출발"
+"내일도착",
+"늦으면보상"
 ],
 "cat": "패션의류잡화",
 "sec": [],
 "img": "https://hanyoungsu03.github.io/toss-deals/img/4886ffd275_720.jpg",
 "link": "https://toss.shopping/_m/r6X85joe",
-"seen": "2026-11-30"
+"seen": "2026-12-01"
 },
 {
 "id": "832f74ea49",
 "name": "베네피온 남성 패션 중목 스트라이프 양말, 7컬러, FREE, 7켤레, 1세트",
 "price": 8980,
 "rating": 4.2,
-"reviews": 1629,
+"reviews": 1679,
 "tags": [
 "1",
 "오늘출발"
@@ -1388,22 +1421,22 @@
 "sec": [],
 "img": "https://hanyoungsu03.github.io/toss-deals/img/832f74ea49_720.jpg",
 "link": "https://toss.shopping/_m/DONrUIwt",
-"seen": "2026-11-30"
+"seen": "2026-12-01"
 },
 {
 "id": "4c3de16c1f",
 "name": "망토담요 단품, 그레이, 130x80cm, 1개",
 "price": 8900,
 "rating": 4.7,
-"reviews": 499,
+"reviews": 502,
 "tags": [
-"7"
+"17"
 ],
 "cat": "패션의류잡화",
 "sec": [],
 "img": "https://hanyoungsu03.github.io/toss-deals/img/4c3de16c1f_720.jpg",
 "link": "https://toss.shopping/_m/LeikVtIs",
-"seen": "2026-11-30"
+"seen": "2026-12-01"
 },
 {
 "id": "01bcb252d1",
@@ -1425,7 +1458,7 @@
 "name": "남성 겨울 배색 라인 파일 중목 양말, 골고루(색상랜덤), FREE, 7켤레, 1세트",
 "price": 9790,
 "rating": 4.4,
-"reviews": 408,
+"reviews": 410,
 "tags": [
 "19",
 "오늘출발"
@@ -1434,23 +1467,23 @@
 "sec": [],
 "img": "https://hanyoungsu03.github.io/toss-deals/img/c32ef1644e_720.jpg",
 "link": "https://toss.shopping/_m/LFF5hqss",
-"seen": "2026-11-30"
+"seen": "2026-12-01"
 },
 {
 "id": "4219f544b8",
 "name": "몽글몽글 도트 양말, 5켤레, 1세트",
-"price": 9702,
+"price": 9800,
 "rating": 4.4,
-"reviews": 551,
+"reviews": 556,
 "tags": [
-"8",
+"6",
 "오늘출발"
 ],
 "cat": "패션의류잡화",
 "sec": [],
 "img": "https://hanyoungsu03.github.io/toss-deals/img/4219f544b8_720.jpg",
 "link": "https://toss.shopping/_m/n0raF4Hp",
-"seen": "2026-11-30"
+"seen": "2026-12-01"
 },
 {
 "id": "2a2c86938a",
@@ -1814,18 +1847,18 @@
 "name": "휴플러스 온열 찜질기, HPG-400B, 베이지, 650x330x10mm, 1개",
 "price": 99000,
 "rating": 4.4,
-"reviews": 308,
+"reviews": 309,
 "tags": [
-"17",
+"19",
 "내일도착",
 "늦으면보상",
 "베스트판매자"
 ],
-"cat": "가구/홈데코",
+"cat": "가전/디지털",
 "sec": [],
 "img": "https://hanyoungsu03.github.io/toss-deals/img/3e4dcf6c24_720.jpg",
 "link": "https://toss.shopping/_m/1B3UlYt7",
-"seen": "2026-11-30",
+"seen": "2026-12-01",
 "rv": "토스가 제일 저렴해서 집에서 사용하려고 하나 더 샀습니다 친구한테도 선물하려구요❤️",
 "rvn": 2,
 "rvw": "김**"
@@ -1835,18 +1868,18 @@
 "name": "멈칫 바이오톡스 디퓨저, 블루밍부케, 200ml, 2개",
 "price": 12800,
 "rating": 4.4,
-"reviews": 534,
+"reviews": 538,
 "tags": [
 "7",
 "10ml당 320원",
 "내일도착",
 "늦으면보상"
 ],
-"cat": "자동차용품",
+"cat": "가전/디지털",
 "sec": [],
 "img": "https://hanyoungsu03.github.io/toss-deals/img/5dd5ae87c0_720.jpg",
 "link": "https://toss.shopping/_m/5LzqD76v",
-"seen": "2026-11-30"
+"seen": "2026-12-01"
 },
 {
 "id": "7510779c49",
@@ -1855,15 +1888,15 @@
 "rating": 4.4,
 "reviews": 156,
 "tags": [
-"19",
+"17",
 "지금 30일 내 최저가예요",
 "오늘출발"
 ],
-"cat": "자동차용품",
+"cat": "가전/디지털",
 "sec": [],
 "img": "https://hanyoungsu03.github.io/toss-deals/img/7510779c49_720.jpg",
 "link": "https://toss.shopping/_m/TcotlXOu",
-"seen": "2026-11-30"
+"seen": "2026-12-01"
 },
 {
 "id": "7a9657b793",
@@ -1872,16 +1905,16 @@
 "rating": 3.7,
 "reviews": 69,
 "tags": [
-"20",
+"18",
 "지금 30일 내 최저가예요",
 "1개당 3,000원",
 "오늘출발"
 ],
-"cat": "자동차용품",
+"cat": "가전/디지털",
 "sec": [],
 "img": "https://hanyoungsu03.github.io/toss-deals/img/7a9657b793_720.jpg",
 "link": "https://toss.shopping/_m/1e0CKtdC",
-"seen": "2026-11-30"
+"seen": "2026-12-01"
 },
 {
 "id": "3c758f699d",
@@ -1904,7 +1937,7 @@
 "name": "소피아 하이웨스트 팬티, L, 스킨 + 옐로우 + 핑크 + 그린 + 블루 + 오렌지 + 카키 + 라벤더, 8개입, 1세트",
 "price": 13800,
 "rating": 4.5,
-"reviews": 1577,
+"reviews": 1579,
 "tags": [
 "26",
 "오늘출발"
@@ -1913,14 +1946,14 @@
 "sec": [],
 "img": "https://hanyoungsu03.github.io/toss-deals/img/27682adb6b_720.jpg",
 "link": "https://toss.shopping/_m/NdWaZwo2",
-"seen": "2026-11-30"
+"seen": "2026-12-01"
 },
 {
 "id": "382b93d33c",
 "name": "더마올로지 하이드로 배리어 딥 모이스처 바디로션, 1L, 2개",
 "price": 13900,
 "rating": 4.6,
-"reviews": 882,
+"reviews": 888,
 "tags": [
 "12",
 "내일도착",
@@ -1931,14 +1964,14 @@
 "sec": [],
 "img": "https://hanyoungsu03.github.io/toss-deals/img/382b93d33c_720.jpg",
 "link": "https://toss.shopping/_m/lJu5Aqei",
-"seen": "2026-11-30"
+"seen": "2026-12-01"
 },
 {
 "id": "e3b8bd8686",
 "name": "알제이 스틸 스키니 마스카라, 블랙, 2개",
 "price": 10900,
 "rating": 4.1,
-"reviews": 5290,
+"reviews": 5308,
 "tags": [
 "2",
 "1개당 5,450원",
@@ -1949,7 +1982,7 @@
 "sec": [],
 "img": "https://hanyoungsu03.github.io/toss-deals/img/e3b8bd8686_720.jpg",
 "link": "https://toss.shopping/_m/pqLCXl51",
-"seen": "2026-11-30",
+"seen": "2026-12-01",
 "rv": "대대대 만족. 완전 좋아요. 기다린. 보람이 있네요. 강력추천 합니다 늦더라도 기다리세요",
 "rvn": 65,
 "rvw": "김**"
@@ -2003,18 +2036,19 @@
 "name": "푸드센터 소갈비살, 200g, 5팩",
 "price": 29900,
 "rating": 4.1,
-"reviews": 15360,
+"reviews": 15391,
 "tags": [
-"70% 특가",
 "지금 30일 내 최저가예요",
 "100g당 2,990원",
 "오늘출발"
 ],
 "cat": "식품",
-"sec": [],
+"sec": [
+"best"
+],
 "img": "https://hanyoungsu03.github.io/toss-deals/img/49b11f3298_720.jpg",
 "link": "https://toss.shopping/_m/1zNTIRbx",
-"seen": "2026-11-30"
+"seen": "2026-12-01"
 },
 {
 "id": "121465b10b",
@@ -2160,7 +2194,7 @@
 "name": "3대째 달인 광천김, 4g, 40봉",
 "price": 13900,
 "rating": 4.8,
-"reviews": 4564,
+"reviews": 4593,
 "tags": [
 "20",
 "10g당 869원",
@@ -2171,7 +2205,7 @@
 "sec": [],
 "img": "https://hanyoungsu03.github.io/toss-deals/img/4352d7174c_720.jpg",
 "link": "https://toss.shopping/_m/bTTfdteg",
-"seen": "2026-11-30",
+"seen": "2026-12-01",
 "off": 41,
 "orig": 23900,
 "unit": "1봉당 348원",
@@ -2186,9 +2220,9 @@
 "name": "아스파시아 모이스트 업 페이스 미스트 알로에, 150ml, 2개",
 "price": 8900,
 "rating": 4.5,
-"reviews": 1275,
+"reviews": 1280,
 "tags": [
-"24",
+"26",
 "내일도착",
 "늦으면보상",
 "미스트 2위"
@@ -2197,7 +2231,7 @@
 "sec": [],
 "img": "https://hanyoungsu03.github.io/toss-deals/img/c10ebcc76c_720.jpg",
 "link": "https://toss.shopping/_m/Vo1WlzPz",
-"seen": "2026-11-30",
+"seen": "2026-12-01",
 "off": 71,
 "orig": 20000,
 "unit": "1개당 2,875원",
@@ -2247,26 +2281,26 @@
 "name": "서가 커널형 유선 이어폰 C타입, SG-EA200, 갤럭시 아이폰 호환, 화이트, 1개",
 "price": 4900,
 "rating": 4.5,
-"reviews": 578,
+"reviews": 582,
 "tags": [
-"15",
+"16",
 "오늘출발",
 "베스트판매자"
 ],
-"cat": "가구/홈데코",
+"cat": "가전/디지털",
 "sec": [],
 "img": "https://hanyoungsu03.github.io/toss-deals/img/2e1e99198b_720.jpg",
 "link": "https://toss.shopping/_m/7W9LtBNj",
-"seen": "2026-11-30"
+"seen": "2026-12-01"
 },
 {
 "id": "3eb786829e",
 "name": "아스파시아 바디미스트 퍼퓸 샤워코롱 돌체베르, 150ml, 1+1 구성, 총 2개",
 "price": 10000,
 "rating": 4.5,
-"reviews": 4223,
+"reviews": 4228,
 "tags": [
-"20",
+"21",
 "10ml당 334원",
 "오늘출발",
 "샤워코롱 1위"
@@ -2275,16 +2309,16 @@
 "sec": [],
 "img": "https://hanyoungsu03.github.io/toss-deals/img/3eb786829e_720.jpg",
 "link": "https://toss.shopping/_m/Xn6YrM2q",
-"seen": "2026-11-30"
+"seen": "2026-12-01"
 },
 {
 "id": "e3d031f3a7",
 "name": "파스쿠치 인텐시브 썬 쌩얼톤업 비비크림, 50ml, 2개",
 "price": 9800,
 "rating": 4.4,
-"reviews": 3146,
+"reviews": 3150,
 "tags": [
-"27",
+"28",
 "10ml당 980원",
 "오늘출발",
 "BB크림 1위"
@@ -2293,7 +2327,7 @@
 "sec": [],
 "img": "https://hanyoungsu03.github.io/toss-deals/img/e3d031f3a7_720.jpg",
 "link": "https://toss.shopping/_m/RXu3b95q",
-"seen": "2026-11-30"
+"seen": "2026-12-01"
 },
 {
 "id": "8e988a8316",
@@ -2401,9 +2435,9 @@
 "name": "좋은콩 두부, 부침 찌개 겸용, 300g, 2개",
 "price": 2500,
 "rating": 4.8,
-"reviews": 9083,
+"reviews": 9335,
 "tags": [
-"6",
+"5",
 "지금 30일 내 최저가예요",
 "베스트판매자"
 ],
@@ -2411,7 +2445,7 @@
 "sec": [],
 "img": "https://hanyoungsu03.github.io/toss-deals/img/d5ee5347c7_720.jpg",
 "link": "https://toss.shopping/_m/j4XAN3l8",
-"seen": "2026-11-30"
+"seen": "2026-12-01"
 },
 {
 "id": "9b1d29ff18",
@@ -2443,11 +2477,11 @@
 "늦으면보상",
 "베스트판매자"
 ],
-"cat": "가구/홈데코",
+"cat": "가전/디지털",
 "sec": [],
 "img": "https://hanyoungsu03.github.io/toss-deals/img/d349401bf5_720.jpg",
 "link": "https://toss.shopping/_m/HumsdE0q",
-"seen": "2026-11-30"
+"seen": "2026-12-01"
 },
 {
 "id": "34cbd11973",
@@ -2528,33 +2562,33 @@
 "name": "자동 가죽 벨트, 삼선, FREE, 1개",
 "price": 5358,
 "rating": 4.2,
-"reviews": 313,
+"reviews": 314,
 "tags": [
-"17",
+"15",
 "지금 30일 내 최저가예요"
 ],
 "cat": "패션의류잡화",
 "sec": [],
 "img": "https://hanyoungsu03.github.io/toss-deals/img/80545a860d_720.jpg",
 "link": "https://toss.shopping/_m/HnsfG6Uy",
-"seen": "2026-11-30"
+"seen": "2026-12-01"
 },
 {
 "id": "a633f1e02e",
 "name": "고릴라왁싱 제로페인 모근 제거기, 1000V, 1개",
 "price": 19900,
 "rating": 4.3,
-"reviews": 137,
+"reviews": 138,
 "tags": [
-"26",
+"25",
 "오늘출발",
 "베스트판매자"
 ],
-"cat": "가구/홈데코",
+"cat": "가전/디지털",
 "sec": [],
 "img": "https://hanyoungsu03.github.io/toss-deals/img/a633f1e02e_720.jpg",
 "link": "https://toss.shopping/_m/RYllTJPa",
-"seen": "2026-11-30"
+"seen": "2026-12-01"
 },
 {
 "id": "d2d7639769",
@@ -2595,7 +2629,7 @@
 "name": "앙쥬 모이스처 알로에 폼클렌징, 100ml, 10개",
 "price": 12400,
 "rating": 4.7,
-"reviews": 1870,
+"reviews": 1876,
 "tags": [
 "22",
 "10ml당 124원",
@@ -2606,7 +2640,7 @@
 "sec": [],
 "img": "https://hanyoungsu03.github.io/toss-deals/img/ada57f3a56_720.jpg",
 "link": "https://toss.shopping/_m/ZlVWldV5",
-"seen": "2026-11-30",
+"seen": "2026-12-01",
 "off": 90,
 "orig": 100000,
 "unit": "1개당 960원",
@@ -2698,7 +2732,7 @@
 "name": "도브 뷰티너리싱 바디워시, 1L, 1개",
 "price": 7700,
 "rating": 4.7,
-"reviews": 418,
+"reviews": 427,
 "tags": [
 "4",
 "베스트판매자",
@@ -2708,25 +2742,25 @@
 "sec": [],
 "img": "https://hanyoungsu03.github.io/toss-deals/img/61469eae2a_720.jpg",
 "link": "https://toss.shopping/_m/HKNTovWa",
-"seen": "2026-11-30"
+"seen": "2026-12-01"
 },
 {
 "id": "56d866b1f6",
 "name": "배스킨라빈스 밀키 드링크 아몬드봉봉, 300ml, 10개",
-"price": 10900,
+"price": 25245,
 "rating": 4.6,
-"reviews": 428,
+"reviews": 434,
 "tags": [
-"선착순특가",
-"내일도착",
-"늦으면보상",
-"베스트판매자"
+"100ml당 842원",
+"오늘출발"
 ],
 "cat": "생활용품",
-"sec": [],
+"sec": [
+"best"
+],
 "img": "https://hanyoungsu03.github.io/toss-deals/img/56d866b1f6_720.jpg",
 "link": "https://toss.shopping/_m/P9G4DYfh",
-"seen": "2026-11-30",
+"seen": "2026-12-01",
 "rv": "배송도 빠르고 제품도 저렴하게 잘 구매했습니다. 맛있습니다",
 "rvn": 1,
 "rvw": "황**"
@@ -2779,26 +2813,26 @@
 "name": "사운독스 골전도형 오픈형 블루투스 무선 이어폰, OWS 800, 아이보리, 1개",
 "price": 16900,
 "rating": 4.4,
-"reviews": 205,
+"reviews": 207,
 "tags": [
-"16",
+"17",
 "내일도착",
 "늦으면보상"
 ],
-"cat": "가구/홈데코",
+"cat": "가전/디지털",
 "sec": [],
 "img": "https://hanyoungsu03.github.io/toss-deals/img/9b2e430d47_720.jpg",
 "link": "https://toss.shopping/_m/n9HTDzdm",
-"seen": "2026-11-30"
+"seen": "2026-12-01"
 },
 {
 "id": "d86d82f819",
 "name": "여성용 스마일 캐릭터 보온 쿠션 중목 양말, 색상혼합, FREE, 10켤레",
 "price": 9800,
 "rating": 4.4,
-"reviews": 296,
+"reviews": 302,
 "tags": [
-"21",
+"22",
 "내일도착",
 "늦으면보상"
 ],
@@ -2806,7 +2840,7 @@
 "sec": [],
 "img": "https://hanyoungsu03.github.io/toss-deals/img/d86d82f819_720.jpg",
 "link": "https://toss.shopping/_m/v0FP9UOz",
-"seen": "2026-11-30"
+"seen": "2026-12-01"
 },
 {
 "id": "817dbbf446",
@@ -2822,7 +2856,7 @@
 "sec": [],
 "img": "https://hanyoungsu03.github.io/toss-deals/img/817dbbf446_720.jpg",
 "link": "https://toss.shopping/_m/v7S2Z983",
-"seen": "2026-11-30"
+"seen": "2026-12-01"
 },
 {
 "id": "6a2a762593",
@@ -2902,7 +2936,7 @@
 "name": "설수련 진 한방 스킨 케어 3종, 본품, 3개 + 휴대용, 2개, 1세트",
 "price": 16900,
 "rating": 4.4,
-"reviews": 1827,
+"reviews": 1830,
 "tags": [
 "11",
 "오늘출발",
@@ -2913,7 +2947,7 @@
 "sec": [],
 "img": "https://hanyoungsu03.github.io/toss-deals/img/4850b7d717_720.jpg",
 "link": "https://toss.shopping/_m/bjRVeSki",
-"seen": "2026-11-30",
+"seen": "2026-12-01",
 "off": 88,
 "orig": 99000,
 "free": true,
@@ -2962,26 +2996,26 @@
 "id": "ddae743f7b",
 "name": "눈누 계란 2단 찜기 DSSM-01Y, 옐로우, 1개",
 "price": 8300,
-"rating": 4.4,
-"reviews": 1046,
+"rating": 4.5,
+"reviews": 1070,
 "tags": [
 "4",
 "지금 30일 내 최저가예요",
 "내일도착",
 "늦으면보상"
 ],
-"cat": "가구/홈데코",
+"cat": "가전/디지털",
 "sec": [],
 "img": "https://hanyoungsu03.github.io/toss-deals/img/ddae743f7b_720.jpg",
 "link": "https://toss.shopping/_m/txv2hxTv",
-"seen": "2026-11-30"
+"seen": "2026-12-01"
 },
 {
 "id": "b2f7dae595",
 "name": "메르헨트 퍼퓸 대용량 바디워시, 베이비파우더, 1L, 2개",
 "price": 9900,
 "rating": 4.6,
-"reviews": 1891,
+"reviews": 1901,
 "tags": [
 "13",
 "100ml당 495원",
@@ -2992,7 +3026,7 @@
 "sec": [],
 "img": "https://hanyoungsu03.github.io/toss-deals/img/b2f7dae595_720.jpg",
 "link": "https://toss.shopping/_m/TVjv91Ek",
-"seen": "2026-11-30"
+"seen": "2026-12-01"
 },
 {
 "id": "e51c04a6b2",
@@ -3068,9 +3102,9 @@
 "name": "한라산의 아침우유, 900ml, 1개",
 "price": 2000,
 "rating": 4.8,
-"reviews": 4891,
+"reviews": 5132,
 "tags": [
-"8",
+"6",
 "지금 30일 내 최저가예요",
 "베스트판매자"
 ],
@@ -3078,7 +3112,7 @@
 "sec": [],
 "img": "https://hanyoungsu03.github.io/toss-deals/img/6b097784a7_720.jpg",
 "link": "https://toss.shopping/_m/hGGCK7VD",
-"seen": "2026-11-30"
+"seen": "2026-12-01"
 },
 {
 "id": "eb048f196c",
@@ -3154,9 +3188,9 @@
 "name": "GAP 제주 감귤 로얄과, 2.5kg, 2개",
 "price": 19200,
 "rating": 4.7,
-"reviews": 159,
+"reviews": 161,
 "tags": [
-"15",
+"14",
 "지금 30일 내 최저가예요",
 "GAP인증",
 "베스트판매자"
@@ -3165,16 +3199,16 @@
 "sec": [],
 "img": "https://hanyoungsu03.github.io/toss-deals/img/7a16fd6d64_720.jpg",
 "link": "https://toss.shopping/_m/nvVxkvG5",
-"seen": "2026-11-30"
+"seen": "2026-12-01"
 },
 {
 "id": "fce4c4d34f",
 "name": "내성발톱 두꺼운 손톱 발톱 손톱깎이, 블랙, 8.7cm, 2개",
 "price": 10196,
 "rating": 4.4,
-"reviews": 527,
+"reviews": 528,
 "tags": [
-"23",
+"24",
 "내일도착",
 "늦으면보상",
 "니퍼 1위"
@@ -3183,16 +3217,16 @@
 "sec": [],
 "img": "https://hanyoungsu03.github.io/toss-deals/img/fce4c4d34f_720.jpg",
 "link": "https://toss.shopping/_m/TpxkTNSa",
-"seen": "2026-11-30"
+"seen": "2026-12-01"
 },
 {
 "id": "b86feba829",
 "name": "여성 브라운 중목 양말, FREE(220-250mm), 5켤레, 2세트",
 "price": 16800,
 "rating": 4.4,
-"reviews": 41,
+"reviews": 42,
 "tags": [
-"25",
+"24",
 "1세트당 8,400원",
 "내일도착",
 "늦으면보상"
@@ -3201,7 +3235,7 @@
 "sec": [],
 "img": "https://hanyoungsu03.github.io/toss-deals/img/b86feba829_720.jpg",
 "link": "https://toss.shopping/_m/btCH8Yny",
-"seen": "2026-11-30"
+"seen": "2026-12-01"
 },
 {
 "id": "0ecdd81de2",
@@ -3359,36 +3393,36 @@
 "name": "스마트폰 태블릿 스탠드 거치대, 블랙, 1개",
 "price": 12990,
 "rating": 4.7,
-"reviews": 526,
+"reviews": 533,
 "tags": [
-"13",
+"14",
 "내일도착",
 "늦으면보상",
 "베스트판매자"
 ],
-"cat": "가구/홈데코",
+"cat": "가전/디지털",
 "sec": [],
 "img": "https://hanyoungsu03.github.io/toss-deals/img/0233dd4962_720.jpg",
 "link": "https://toss.shopping/_m/NJIyMXbl",
-"seen": "2026-11-30"
+"seen": "2026-12-01"
 },
 {
 "id": "a64893839f",
 "name": "에이팔란스 대용량 보조배터리, 20000mAh, 블랙, 1개",
 "price": 16900,
 "rating": 4.6,
-"reviews": 1333,
+"reviews": 1340,
 "tags": [
-"11",
+"12",
 "지금 30일 내 최저가예요",
 "내일도착",
 "늦으면보상"
 ],
-"cat": "가구/홈데코",
+"cat": "가전/디지털",
 "sec": [],
 "img": "https://hanyoungsu03.github.io/toss-deals/img/a64893839f_720.jpg",
 "link": "https://toss.shopping/_m/F4w7Yavd",
-"seen": "2026-11-30"
+"seen": "2026-12-01"
 },
 {
 "id": "c4be18e99a",
@@ -3450,7 +3484,7 @@
 "name": "알참참 구운계란 대란, 30구, 1개",
 "price": 10890,
 "rating": 4.6,
-"reviews": 10313,
+"reviews": 10354,
 "tags": [
 "17",
 "내일도착",
@@ -3461,7 +3495,7 @@
 "sec": [],
 "img": "https://hanyoungsu03.github.io/toss-deals/img/326dfb8ecd_720.jpg",
 "link": "https://toss.shopping/_m/rOullRs9",
-"seen": "2026-11-30"
+"seen": "2026-12-01"
 },
 {
 "id": "2e62fa7577",
@@ -3492,11 +3526,11 @@
 "1개당 7,100원",
 "오늘출발"
 ],
-"cat": "자동차용품",
+"cat": "가전/디지털",
 "sec": [],
 "img": "https://hanyoungsu03.github.io/toss-deals/img/b3049691ce_720.jpg",
 "link": "https://toss.shopping/_m/ZKuZUxon",
-"seen": "2026-11-30"
+"seen": "2026-12-01"
 },
 {
 "id": "4f9298b3a3",
@@ -3527,11 +3561,11 @@
 "내일도착",
 "늦으면보상"
 ],
-"cat": "자동차용품",
+"cat": "가전/디지털",
 "sec": [],
 "img": "https://hanyoungsu03.github.io/toss-deals/img/bc66c7d69e_720.jpg",
 "link": "https://toss.shopping/_m/BXKF6oNk",
-"seen": "2026-11-30"
+"seen": "2026-12-01"
 },
 {
 "id": "0fb4b03e3d",
@@ -3707,18 +3741,18 @@
 "name": "AC+ 트러블 패치, 56매, 4개",
 "price": 4900,
 "rating": 4.7,
-"reviews": 1443,
+"reviews": 1477,
 "tags": [
 "7",
 "1개당 1,225원",
-"오늘출발",
-"베스트판매자"
+"내일도착",
+"늦으면보상"
 ],
 "cat": "뷰티",
 "sec": [],
 "img": "https://hanyoungsu03.github.io/toss-deals/img/86df1e1a3e_720.jpg",
 "link": "https://toss.shopping/_m/J3xYaVc7",
-"seen": "2026-11-30"
+"seen": "2026-12-01"
 },
 {
 "id": "952250d385",
@@ -3727,16 +3761,16 @@
 "rating": 4.5,
 "reviews": 75,
 "tags": [
-"16",
+"14",
 "10ml당 157원",
 "내일도착",
 "늦으면보상"
 ],
-"cat": "자동차용품",
+"cat": "가전/디지털",
 "sec": [],
 "img": "https://hanyoungsu03.github.io/toss-deals/img/952250d385_720.jpg",
 "link": "https://toss.shopping/_m/T2QiJOI4",
-"seen": "2026-11-30"
+"seen": "2026-12-01"
 },
 {
 "id": "e4c15af9bc",
@@ -3875,12 +3909,12 @@
 {
 "id": "37322b7029",
 "name": "파파네정육점 통삼겹살, 수육용, 1kg, 2개",
-"price": 18810,
+"price": 19800,
 "rating": 4.3,
-"reviews": 10314,
+"reviews": 10484,
 "tags": [
-"2",
-"100g당 941원",
+"3",
+"100g당 990원",
 "내일도착",
 "늦으면보상"
 ],
@@ -3888,7 +3922,7 @@
 "sec": [],
 "img": "https://hanyoungsu03.github.io/toss-deals/img/37322b7029_720.jpg",
 "link": "https://toss.shopping/_m/Xf5fGG41",
-"seen": "2026-11-30",
+"seen": "2026-12-01",
 "off": 55,
 "orig": 35600,
 "unit": "100g당 795원",
@@ -3948,34 +3982,34 @@
 "name": "MOLANCANO 듀얼 마그네틱 손난로, 6000mAh, 충전식, 휴대용, 1쌍",
 "price": 19800,
 "rating": 4.7,
-"reviews": 252,
+"reviews": 257,
 "tags": [
-"10",
+"11",
 "내일도착",
 "늦으면보상"
 ],
-"cat": "가구/홈데코",
+"cat": "가전/디지털",
 "sec": [],
 "img": "https://hanyoungsu03.github.io/toss-deals/img/50b885af4e_720.jpg",
 "link": "https://toss.shopping/_m/5EAH0A5",
-"seen": "2026-11-30"
+"seen": "2026-12-01"
 },
 {
 "id": "23740519e9",
 "name": "로로보아 스타일톡 무선 헤어브러쉬, 미스틱퍼플, 1개",
-"price": 12500,
+"price": 15900,
 "rating": 3.9,
-"reviews": 274,
+"reviews": 276,
 "tags": [
-"14",
+"15",
 "내일도착",
 "늦으면보상"
 ],
-"cat": "가구/홈데코",
+"cat": "가전/디지털",
 "sec": [],
 "img": "https://hanyoungsu03.github.io/toss-deals/img/23740519e9_720.jpg",
 "link": "https://toss.shopping/_m/Lzxfuh4p",
-"seen": "2026-11-30",
+"seen": "2026-12-01",
 "off": 75,
 "orig": 50000,
 "free": true,
@@ -3987,11 +4021,11 @@
 {
 "id": "ea80f1e47a",
 "name": "허만두 잎새만두, 알찬고기 1.4kg 1봉 + 알찬김치 1.4kg 1봉, 1세트",
-"price": 13900,
+"price": 14600,
 "rating": 4.4,
-"reviews": 8814,
+"reviews": 8894,
 "tags": [
-"11",
+"12",
 "내일도착",
 "늦으면보상"
 ],
@@ -3999,7 +4033,24 @@
 "sec": [],
 "img": "https://hanyoungsu03.github.io/toss-deals/img/ea80f1e47a_720.jpg",
 "link": "https://toss.shopping/_m/zBhsLsW1",
-"seen": "2026-11-30"
+"seen": "2026-12-01"
+},
+{
+"id": "b81e2db4f3",
+"name": "마이산 정기담은 메추리알 장조림, 1kg, 1개",
+"price": 15100,
+"rating": 4.2,
+"reviews": 43,
+"tags": [
+"30",
+"10g당 151원",
+"베스트판매자"
+],
+"cat": "식품",
+"sec": [],
+"img": "https://hanyoungsu03.github.io/toss-deals/img/b81e2db4f3_720.jpg",
+"link": "https://toss.shopping/_m/haeSaYAd",
+"seen": "2026-12-01"
 },
 {
 "id": "7d7ada1ab4",
@@ -4092,19 +4143,19 @@
 "id": "8273b30196",
 "name": "소하임 겨울용 극세사 차렵이불, 라이트그레이, Q, 180x210cm, 1개",
 "price": 29580,
-"rating": 4.9,
-"reviews": 14,
+"rating": 4.8,
+"reviews": 16,
 "tags": [
-"30",
+"28",
 "내일도착",
 "늦으면보상",
 "베스트판매자"
 ],
-"cat": "자동차용품",
+"cat": "가전/디지털",
 "sec": [],
 "img": "https://hanyoungsu03.github.io/toss-deals/img/8273b30196_720.jpg",
 "link": "https://toss.shopping/_m/5yDDajuD",
-"seen": "2026-11-30"
+"seen": "2026-12-01"
 },
 {
 "id": "3257cd1d12",
@@ -4128,18 +4179,18 @@
 "id": "d8139df737",
 "name": "알프레미오 극세사 체크 담요, 네이비, 150x200cm, 1개",
 "price": 11900,
-"rating": 4.3,
-"reviews": 201,
+"rating": 4.2,
+"reviews": 203,
 "tags": [
-"13",
+"12",
 "내일도착",
 "늦으면보상"
 ],
-"cat": "자동차용품",
+"cat": "가전/디지털",
 "sec": [],
 "img": "https://hanyoungsu03.github.io/toss-deals/img/d8139df737_720.jpg",
 "link": "https://toss.shopping/_m/zxKUy9mq",
-"seen": "2026-11-30"
+"seen": "2026-12-01"
 },
 {
 "id": "5a95788a1c",
@@ -4226,9 +4277,9 @@
 {
 "id": "9e1f434027",
 "name": "프리미엄 스퀘어 롱스카프 4종 세트, 스퀘어 + 체스브라운 + 체스 스카이블루 + ET패턴, 1세트",
-"price": 14490,
+"price": 14055,
 "rating": 4.5,
-"reviews": 1372,
+"reviews": 1374,
 "tags": [
 "13",
 "오늘출발"
@@ -4237,17 +4288,17 @@
 "sec": [],
 "img": "https://hanyoungsu03.github.io/toss-deals/img/9e1f434027_720.jpg",
 "link": "https://toss.shopping/_m/rCzMJDxy",
-"seen": "2026-11-30"
+"seen": "2026-12-01"
 },
 {
 "id": "6d98bf1e8f",
 "name": "뒤꿈치 실리콘 패드, 스킨, 9 x 11.5cm, 2개",
-"price": 6000,
+"price": 5500,
 "rating": 4.1,
-"reviews": 538,
+"reviews": 541,
 "tags": [
 "18",
-"1개당 3,000원",
+"1개당 2,750원",
 "내일도착",
 "늦으면보상"
 ],
@@ -4255,16 +4306,16 @@
 "sec": [],
 "img": "https://hanyoungsu03.github.io/toss-deals/img/6d98bf1e8f_720.jpg",
 "link": "https://toss.shopping/_m/5tvOLFnq",
-"seen": "2026-11-30"
+"seen": "2026-12-01"
 },
 {
 "id": "eff0597e1b",
 "name": "퍼피띵 블루라이트 차단 모노 프레임 패션 뿔테 안경, 매트 블랙, 1개",
 "price": 5200,
 "rating": 4.1,
-"reviews": 410,
+"reviews": 412,
 "tags": [
-"6",
+"4",
 "내일도착",
 "늦으면보상"
 ],
@@ -4272,7 +4323,7 @@
 "sec": [],
 "img": "https://hanyoungsu03.github.io/toss-deals/img/eff0597e1b_720.jpg",
 "link": "https://toss.shopping/_m/NHQnphvj",
-"seen": "2026-11-30"
+"seen": "2026-12-01"
 },
 {
 "id": "c31a790e33",
@@ -4281,14 +4332,14 @@
 "rating": 4.1,
 "reviews": 36,
 "tags": [
-"20",
+"21",
 "오늘출발"
 ],
 "cat": "패션의류잡화",
 "sec": [],
 "img": "https://hanyoungsu03.github.io/toss-deals/img/c31a790e33_720.jpg",
 "link": "https://toss.shopping/_m/P4rujOBb",
-"seen": "2026-11-30"
+"seen": "2026-12-01"
 },
 {
 "id": "f46cc31348",
@@ -4650,16 +4701,16 @@
 "rating": 0.0,
 "reviews": 0,
 "tags": [
-"21",
+"20",
 "내일도착",
 "늦으면보상",
-"4 (273)"
+"4 (285)"
 ],
-"cat": "가구/홈데코",
+"cat": "가전/디지털",
 "sec": [],
 "img": "https://hanyoungsu03.github.io/toss-deals/img/d7a967f74f_720.jpg",
 "link": "https://toss.shopping/_m/Pc5ZPPLl",
-"seen": "2026-11-30",
+"seen": "2026-12-01",
 "off": 61,
 "orig": 12900,
 "free": true,
@@ -4812,26 +4863,26 @@
 "name": "AULA S102PRO 유무선 독거미 한글 저소음 멤브레인 키보드, 국내정품, 핑크, 1개",
 "price": 29800,
 "rating": 4.8,
-"reviews": 77,
+"reviews": 78,
 "tags": [
-"30",
-"내일출발",
+"28",
+"오늘출발",
 "베스트판매자"
 ],
-"cat": "가구/홈데코",
+"cat": "가전/디지털",
 "sec": [],
 "img": "https://hanyoungsu03.github.io/toss-deals/img/63545f41ef_720.jpg",
 "link": "https://toss.shopping/_m/VRB658yp",
-"seen": "2026-11-29"
+"seen": "2026-12-01"
 },
 {
 "id": "bd376f383b",
 "name": "바세린 코코아 쉬머 젤리 스틱, 15g, 1개",
 "price": 7600,
 "rating": 4.3,
-"reviews": 108,
+"reviews": 109,
 "tags": [
-"15",
+"17",
 "지금 30일 내 최저가예요",
 "오늘출발",
 "베스트판매자"
@@ -4840,39 +4891,38 @@
 "sec": [],
 "img": "https://hanyoungsu03.github.io/toss-deals/img/bd376f383b_720.jpg",
 "link": "https://toss.shopping/_m/djEWckpv",
-"seen": "2026-11-30"
+"seen": "2026-12-01"
 },
 {
 "id": "1bdd43e0c7",
 "name": "소소안 극세사 발매트, 차콜 1개 + 랜덤 1개, 2개",
-"price": 11335,
+"price": 11450,
 "rating": 4.1,
-"reviews": 547,
+"reviews": 552,
 "tags": [
-"14",
-"지금 30일 내 최저가예요",
+"13",
 "오늘출발"
 ],
-"cat": "자동차용품",
+"cat": "가전/디지털",
 "sec": [],
 "img": "https://hanyoungsu03.github.io/toss-deals/img/1bdd43e0c7_720.jpg",
 "link": "https://toss.shopping/_m/ZmrNhR4x",
-"seen": "2026-11-30"
+"seen": "2026-12-01"
 },
 {
 "id": "8c4b65e0a0",
 "name": "모던 밍크 극세사 담요, 지그재그, 190x230cm, 1개",
 "price": 17900,
 "rating": 4.6,
-"reviews": 117,
+"reviews": 119,
 "tags": [
-"24"
+"21"
 ],
-"cat": "자동차용품",
+"cat": "가전/디지털",
 "sec": [],
 "img": "https://hanyoungsu03.github.io/toss-deals/img/8c4b65e0a0_720.jpg",
 "link": "https://toss.shopping/_m/FNUDWi68",
-"seen": "2026-11-30"
+"seen": "2026-12-01"
 },
 {
 "id": "10349a2680",
@@ -5022,17 +5072,19 @@
 "name": "제주 감귤, 대과(2L이상), 10kg, 1박스",
 "price": 9500,
 "rating": 4.6,
-"reviews": 1700,
+"reviews": 1788,
 "tags": [
-"66% 특가",
+"6",
 "100g당 95원",
 "오늘출발"
 ],
 "cat": "식품",
-"sec": [],
+"sec": [
+"best"
+],
 "img": "https://hanyoungsu03.github.io/toss-deals/img/1e640e15ee_720.jpg",
 "link": "https://toss.shopping/_m/JJs5DNcz",
-"seen": "2026-11-30"
+"seen": "2026-12-01"
 },
 {
 "id": "a80ceac1dd",
@@ -5057,9 +5109,9 @@
 "name": "서귀포 조생 감귤, 최고15Brix, 10kg, 1개",
 "price": 11800,
 "rating": 4.3,
-"reviews": 2162,
+"reviews": 2563,
 "tags": [
-"4",
+"9",
 "지금 30일 내 최저가예요",
 "100g당 118원"
 ],
@@ -5067,14 +5119,14 @@
 "sec": [],
 "img": "https://hanyoungsu03.github.io/toss-deals/img/2a37a7dbf6_720.jpg",
 "link": "https://toss.shopping/_m/roTqIszc",
-"seen": "2026-11-30"
+"seen": "2026-12-01"
 },
 {
 "id": "67f34184d7",
 "name": "깨끗한나라 순수 소프트, 3겹, 27m, 12롤, 1팩",
 "price": 7810,
 "rating": 4.1,
-"reviews": 2632,
+"reviews": 2657,
 "tags": [
 "58% 특가",
 "10m당 242원",
@@ -5082,10 +5134,12 @@
 "늦으면보상"
 ],
 "cat": "생활용품",
-"sec": [],
+"sec": [
+"best"
+],
 "img": "https://hanyoungsu03.github.io/toss-deals/img/67f34184d7_720.jpg",
 "link": "https://toss.shopping/_m/hiPOGrpk",
-"seen": "2026-11-30"
+"seen": "2026-12-01"
 },
 {
 "id": "df6805b89b",
@@ -5147,7 +5201,7 @@
 "name": "메르헨트 퍼퓸 대용량 샴푸, 호텔 딥 우드향, 1L, 2개",
 "price": 9900,
 "rating": 4.6,
-"reviews": 2302,
+"reviews": 2324,
 "tags": [
 "6",
 "100ml당 495원",
@@ -5158,14 +5212,14 @@
 "sec": [],
 "img": "https://hanyoungsu03.github.io/toss-deals/img/23c0d8d226_720.jpg",
 "link": "https://toss.shopping/_m/1vRBskv8",
-"seen": "2026-11-30"
+"seen": "2026-12-01"
 },
 {
 "id": "7d3de00037",
 "name": "메르헨트 마이크로 미셀라 딥 클렌징폼, 230ml, 4개",
 "price": 11900,
 "rating": 4.6,
-"reviews": 2075,
+"reviews": 2093,
 "tags": [
 "16",
 "10ml당 130원",
@@ -5176,7 +5230,7 @@
 "sec": [],
 "img": "https://hanyoungsu03.github.io/toss-deals/img/7d3de00037_720.jpg",
 "link": "https://toss.shopping/_m/hyeQEx3b",
-"seen": "2026-11-30"
+"seen": "2026-12-01"
 },
 {
 "id": "c67a095fb1",
@@ -5203,16 +5257,16 @@
 "rating": 4.5,
 "reviews": 83,
 "tags": [
-"6",
+"5",
 "10ml당 181원",
 "내일도착",
 "늦으면보상"
 ],
-"cat": "자동차용품",
+"cat": "가전/디지털",
 "sec": [],
 "img": "https://hanyoungsu03.github.io/toss-deals/img/9834749289_720.jpg",
 "link": "https://toss.shopping/_m/1fW7qX7i",
-"seen": "2026-11-30"
+"seen": "2026-12-01"
 },
 {
 "id": "743ab94c91",
@@ -5221,15 +5275,15 @@
 "rating": 0.0,
 "reviews": 0,
 "tags": [
-"12",
+"10",
 "오늘출발",
-"5 (1)"
+"5 (2)"
 ],
-"cat": "자동차용품",
+"cat": "가전/디지털",
 "sec": [],
 "img": "https://hanyoungsu03.github.io/toss-deals/img/743ab94c91_720.jpg",
 "link": "https://toss.shopping/_m/NfUZz3Mr",
-"seen": "2026-11-30"
+"seen": "2026-12-01"
 },
 {
 "id": "42dcfccfe4",
@@ -5251,7 +5305,7 @@
 "name": "발이 편한 카바 밴딩 중목 양말, 화이트, 10켤레",
 "price": 6900,
 "rating": 4.5,
-"reviews": 13390,
+"reviews": 13394,
 "tags": [
 "5",
 "오늘출발"
@@ -5260,7 +5314,7 @@
 "sec": [],
 "img": "https://hanyoungsu03.github.io/toss-deals/img/87bdba3cae_720.jpg",
 "link": "https://toss.shopping/_m/PiDDDUBs",
-"seen": "2026-11-30"
+"seen": "2026-12-01"
 },
 {
 "id": "1cec3035e8",
@@ -5373,16 +5427,16 @@
 "rating": 4.1,
 "reviews": 36,
 "tags": [
-"27",
+"26",
 "지금 30일 내 최저가예요",
 "내일도착",
 "늦으면보상"
 ],
-"cat": "가구/홈데코",
+"cat": "가전/디지털",
 "sec": [],
 "img": "https://hanyoungsu03.github.io/toss-deals/img/e1a1864166_720.jpg",
 "link": "https://toss.shopping/_m/T7DTQiY2",
-"seen": "2026-11-30"
+"seen": "2026-12-01"
 },
 {
 "id": "05a7510cb4",
@@ -5391,48 +5445,48 @@
 "rating": 4.6,
 "reviews": 12,
 "tags": [
-"8",
+"6",
 "내일도착",
 "늦으면보상",
 "베스트판매자"
 ],
-"cat": "자동차용품",
+"cat": "가전/디지털",
 "sec": [],
 "img": "https://hanyoungsu03.github.io/toss-deals/img/05a7510cb4_720.jpg",
 "link": "https://toss.shopping/_m/jGTI9GW5",
-"seen": "2026-11-30"
+"seen": "2026-12-01"
 },
 {
 "id": "3e12772595",
 "name": "코잠데이 SS 이불+패드+베개커버+베개솜 세트, 무지블루, 1세트",
-"price": 33561,
+"price": 32900,
 "rating": 4.5,
-"reviews": 101,
+"reviews": 102,
 "tags": [
-"25"
+"23"
 ],
-"cat": "자동차용품",
+"cat": "가전/디지털",
 "sec": [],
 "img": "https://hanyoungsu03.github.io/toss-deals/img/3e12772595_720.jpg",
 "link": "https://toss.shopping/_m/nJVrYuTg",
-"seen": "2026-11-30"
+"seen": "2026-12-01"
 },
 {
 "id": "7f8ed8b49f",
 "name": "모던 밍크 극세사 담요, 스퀘어, 190x230cm, 1개",
-"price": 13700,
+"price": 16900,
 "rating": 4.4,
-"reviews": 457,
+"reviews": 519,
 "tags": [
 "2",
 "내일도착",
 "늦으면보상"
 ],
-"cat": "자동차용품",
+"cat": "가전/디지털",
 "sec": [],
 "img": "https://hanyoungsu03.github.io/toss-deals/img/7f8ed8b49f_720.jpg",
 "link": "https://toss.shopping/_m/XeC0kHId",
-"seen": "2026-11-30"
+"seen": "2026-12-01"
 },
 {
 "id": "eb03083baf",
@@ -5441,14 +5495,14 @@
 "rating": 4.4,
 "reviews": 116,
 "tags": [
-"23",
+"20",
 "오늘출발"
 ],
-"cat": "자동차용품",
+"cat": "가전/디지털",
 "sec": [],
 "img": "https://hanyoungsu03.github.io/toss-deals/img/eb03083baf_720.jpg",
 "link": "https://toss.shopping/_m/zH8yW1w9",
-"seen": "2026-11-30"
+"seen": "2026-12-01"
 },
 {
 "id": "0c45a84f6b",
@@ -5693,52 +5747,54 @@
 "name": "제주 타이벡 감귤, 중대, 3kg, 1박스",
 "price": 5900,
 "rating": 3.4,
-"reviews": 4002,
+"reviews": 4057,
 "tags": [
-"5",
+"3",
 "지금 30일 내 최저가예요"
 ],
 "cat": "식품",
-"sec": [],
+"sec": [
+"best"
+],
 "img": "https://hanyoungsu03.github.io/toss-deals/img/864f9b8cd7_720.jpg",
 "link": "https://toss.shopping/_m/Jh75lvo7",
-"seen": "2026-11-30"
+"seen": "2026-12-01"
 },
 {
 "id": "58bede6093",
 "name": "프리미엄 C타입 오픈형 유선 이어폰, PR-ER100, 화이트, 1.2m, 1개",
 "price": 5761,
 "rating": 4.3,
-"reviews": 1756,
+"reviews": 1763,
 "tags": [
 "2",
 "지금 30일 내 최저가예요",
 "내일도착",
 "늦으면보상"
 ],
-"cat": "가구/홈데코",
+"cat": "가전/디지털",
 "sec": [],
 "img": "https://hanyoungsu03.github.io/toss-deals/img/58bede6093_720.jpg",
 "link": "https://toss.shopping/_m/HnCO5Yun",
-"seen": "2026-11-30"
+"seen": "2026-12-01"
 },
 {
 "id": "0265c8676e",
 "name": "에이팔란스 LED 전력표시 PD 240W C to C 초고속 충전 데이터 케이블, 라이트 그레이, 1.8m, 2개",
 "price": 8800,
 "rating": 4.7,
-"reviews": 211,
+"reviews": 212,
 "tags": [
 "23",
 "지금 30일 내 최저가예요",
 "1개당 4,400원",
 "오늘출발"
 ],
-"cat": "가구/홈데코",
+"cat": "가전/디지털",
 "sec": [],
 "img": "https://hanyoungsu03.github.io/toss-deals/img/0265c8676e_720.jpg",
 "link": "https://toss.shopping/_m/rsPng7ss",
-"seen": "2026-11-30"
+"seen": "2026-12-01"
 },
 {
 "id": "981b4e650d",
@@ -5761,9 +5817,9 @@
 "name": "스파클 생수, 무라벨, 500ml, 60병",
 "price": 12480,
 "rating": 4.9,
-"reviews": 29653,
+"reviews": 29667,
 "tags": [
-"4",
+"22",
 "100ml당 42원",
 "오늘출발",
 "베스트판매자"
@@ -5772,17 +5828,17 @@
 "sec": [],
 "img": "https://hanyoungsu03.github.io/toss-deals/img/5a810b9a07_720.jpg",
 "link": "https://toss.shopping/_m/b650spSf",
-"seen": "2026-11-30"
+"seen": "2026-12-01"
 },
 {
 "id": "23d8baeee7",
 "name": "셰프애찬 청양 맵짤이, 225g, 2개",
-"price": 17900,
+"price": 25800,
 "rating": 4.8,
-"reviews": 9986,
+"reviews": 10005,
 "tags": [
 "16",
-"100g당 3,978원",
+"100g당 5,734원",
 "내일도착",
 "늦으면보상"
 ],
@@ -5790,7 +5846,7 @@
 "sec": [],
 "img": "https://hanyoungsu03.github.io/toss-deals/img/23d8baeee7_720.jpg",
 "link": "https://toss.shopping/_m/DN4cOEti",
-"seen": "2026-11-30"
+"seen": "2026-12-01"
 },
 {
 "id": "f194e59a73",
@@ -5808,43 +5864,43 @@
 "sec": [],
 "img": "https://hanyoungsu03.github.io/toss-deals/img/f194e59a73_720.jpg",
 "link": "https://toss.shopping/_m/14jGzmb7",
-"seen": "2026-11-30"
+"seen": "2026-12-01"
 },
 {
 "id": "0ba47426d0",
 "name": "레이데이 비타민C 에너지 앰플, 13ml, 5개",
-"price": 9900,
+"price": 8450,
 "rating": 4.6,
-"reviews": 5024,
+"reviews": 5034,
 "tags": [
 "30",
-"10ml당 1,524원",
-"오늘출발",
-"앰플 2위"
+"지금 30일 내 최저가예요",
+"10ml당 1,300원",
+"오늘출발"
 ],
 "cat": "뷰티",
 "sec": [],
 "img": "https://hanyoungsu03.github.io/toss-deals/img/0ba47426d0_720.jpg",
 "link": "https://toss.shopping/_m/ZmhzfdVk",
-"seen": "2026-11-30"
+"seen": "2026-12-01"
 },
 {
 "id": "3e3cc1ebaa",
 "name": "라오메뜨 전설의패치 레전드, 준대형, 40매, 10개",
-"price": 99900,
+"price": 89000,
 "rating": 4.8,
 "reviews": 205,
 "tags": [
 "5",
-"1개당 9,990원",
-"내일도착",
-"늦으면보상"
+"지금 30일 내 최저가예요",
+"1개당 8,900원",
+"내일도착"
 ],
 "cat": "뷰티",
 "sec": [],
 "img": "https://hanyoungsu03.github.io/toss-deals/img/3e3cc1ebaa_720.jpg",
 "link": "https://toss.shopping/_m/LWLi36g7",
-"seen": "2026-11-30"
+"seen": "2026-12-01"
 },
 {
 "id": "2d94b6c2ea",
@@ -5853,16 +5909,16 @@
 "rating": 4.6,
 "reviews": 286,
 "tags": [
-"17",
+"25",
 "지금 30일 내 최저가예요",
 "1개당 6,950원",
 "오늘출발"
 ],
-"cat": "자동차용품",
+"cat": "가전/디지털",
 "sec": [],
 "img": "https://hanyoungsu03.github.io/toss-deals/img/2d94b6c2ea_720.jpg",
 "link": "https://toss.shopping/_m/DTD7WRBz",
-"seen": "2026-11-30"
+"seen": "2026-12-01"
 },
 {
 "id": "a1e0694823",
@@ -5871,16 +5927,16 @@
 "rating": 4.2,
 "reviews": 11,
 "tags": [
-"18",
+"15",
 "1개당 6,450원",
 "내일도착",
 "늦으면보상"
 ],
-"cat": "자동차용품",
+"cat": "가전/디지털",
 "sec": [],
 "img": "https://hanyoungsu03.github.io/toss-deals/img/a1e0694823_720.jpg",
 "link": "https://toss.shopping/_m/VaHAVfHt",
-"seen": "2026-11-30"
+"seen": "2026-12-01"
 },
 {
 "id": "dba95e7742",
@@ -5902,11 +5958,12 @@
 {
 "id": "79ca45e855",
 "name": "기모 보온 니삭스, 색상 골고루, 6종, 1세트",
-"price": 9800,
+"price": 8160,
 "rating": 4.4,
-"reviews": 2594,
+"reviews": 2611,
 "tags": [
-"선착순특가",
+"2",
+"지금 30일 내 최저가예요",
 "내일도착",
 "늦으면보상"
 ],
@@ -5914,7 +5971,7 @@
 "sec": [],
 "img": "https://hanyoungsu03.github.io/toss-deals/img/79ca45e855_720.jpg",
 "link": "https://toss.shopping/_m/NOjhxWh7",
-"seen": "2026-11-30",
+"seen": "2026-12-01",
 "rv": "저렴하게 잘 샀어요 ㅎㅎ 배송도 빠르고 포장도 꼼꼼하게 잘 해서 보내주셔서 감사합니다",
 "rvn": 3,
 "rvw": "황**"
@@ -5924,9 +5981,9 @@
 "name": "하루연구소 여성 팬티 7종세트, 혼합, L, 1세트",
 "price": 11900,
 "rating": 4.1,
-"reviews": 107,
+"reviews": 110,
 "tags": [
-"12",
+"11",
 "내일도착",
 "늦으면보상"
 ],
@@ -5934,7 +5991,7 @@
 "sec": [],
 "img": "https://hanyoungsu03.github.io/toss-deals/img/581850bb0a_720.jpg",
 "link": "https://toss.shopping/_m/JstI1SUA",
-"seen": "2026-11-30"
+"seen": "2026-12-01"
 },
 {
 "id": "521979489d",
@@ -5943,14 +6000,14 @@
 "rating": 3.9,
 "reviews": 10,
 "tags": [
-"15",
+"14",
 "오늘출발"
 ],
 "cat": "패션의류잡화",
 "sec": [],
 "img": "https://hanyoungsu03.github.io/toss-deals/img/521979489d_720.jpg",
 "link": "https://toss.shopping/_m/zTUdwyOa",
-"seen": "2026-11-30"
+"seen": "2026-12-01"
 },
 {
 "id": "2c77cff56a",
@@ -6311,16 +6368,16 @@
 "name": "에브리워터 무라벨, 500ml, 40개",
 "price": 7880,
 "rating": 4.8,
-"reviews": 75742,
+"reviews": 75982,
 "tags": [
-"13",
+"10",
 "100ml당 40원"
 ],
 "cat": "식품",
 "sec": [],
 "img": "https://hanyoungsu03.github.io/toss-deals/img/c2d6a49fa0_720.jpg",
 "link": "https://toss.shopping/_m/749ktq7A",
-"seen": "2026-11-30"
+"seen": "2026-12-01"
 },
 {
 "id": "226cb4763f",
@@ -6362,9 +6419,9 @@
 "name": "누벨린 디펜턴 토탈 솔루션 앰플 세럼, 30ml, 2개",
 "price": 14900,
 "rating": 4.6,
-"reviews": 514,
+"reviews": 523,
 "tags": [
-"19",
+"20",
 "10ml당 2,484원",
 "내일도착",
 "늦으면보상"
@@ -6373,14 +6430,14 @@
 "sec": [],
 "img": "https://hanyoungsu03.github.io/toss-deals/img/b00088187d_720.jpg",
 "link": "https://toss.shopping/_m/pw4HkcKo",
-"seen": "2026-11-30"
+"seen": "2026-12-01"
 },
 {
 "id": "edc17fd046",
 "name": "메르헨트 딥 모이스춰 바세린 바디워시, 1L, 2개",
-"price": 11890,
+"price": 11900,
 "rating": 4.6,
-"reviews": 458,
+"reviews": 489,
 "tags": [
 "25",
 "100ml당 595원",
@@ -6391,7 +6448,7 @@
 "sec": [],
 "img": "https://hanyoungsu03.github.io/toss-deals/img/edc17fd046_720.jpg",
 "link": "https://toss.shopping/_m/xunfDyIe",
-"seen": "2026-11-30"
+"seen": "2026-12-01"
 },
 {
 "id": "f4998aaccc",
@@ -6488,18 +6545,22 @@
 {
 "id": "c252a83c58",
 "name": "꿀이구마 호박 찹쌀 약과, 30g, 30개",
-"price": 15280,
+"price": 8900,
 "rating": 4.7,
-"reviews": 19675,
+"reviews": 20398,
 "tags": [
-"1",
-"10g당 170원"
+"8",
+"10g당 99원",
+"내일도착",
+"늦으면보상"
 ],
 "cat": "식품",
-"sec": [],
+"sec": [
+"best"
+],
 "img": "https://hanyoungsu03.github.io/toss-deals/img/c252a83c58_720.jpg",
 "link": "https://toss.shopping/_m/xROSJutt",
-"seen": "2026-11-30",
+"seen": "2026-12-01",
 "rv": "남편과 딸이 맛있어서 재구매해 달래요 하나씩 개별포장이라 가방안에 넣고 다닐수 있어 좋아요",
 "rvn": 20,
 "rvw": "유**"
@@ -6630,7 +6691,7 @@
 "name": "청우 오즈랜드 쫀득감자떡쿠키, 860g, 1박스",
 "price": 6900,
 "rating": 4.2,
-"reviews": 1218,
+"reviews": 1257,
 "tags": [
 "69% 특가",
 "지금 30일 내 최저가예요",
@@ -6638,10 +6699,12 @@
 "오늘출발"
 ],
 "cat": "식품",
-"sec": [],
+"sec": [
+"best"
+],
 "img": "https://hanyoungsu03.github.io/toss-deals/img/53918bea1d_720.jpg",
 "link": "https://toss.shopping/_m/D9PEWRGo",
-"seen": "2026-11-30"
+"seen": "2026-12-01"
 },
 {
 "id": "7b3cc24538",
@@ -6664,19 +6727,19 @@
 {
 "id": "360d078b33",
 "name": "가쯔 로이드 이동식 트롤리 틈새 수납장, 그레이쉬베이지, 3단, 1개",
-"price": 11900,
+"price": 9900,
 "rating": 4.4,
 "reviews": 205,
 "tags": [
-"28",
+"24",
 "내일도착",
 "늦으면보상"
 ],
-"cat": "자동차용품",
+"cat": "가전/디지털",
 "sec": [],
 "img": "https://hanyoungsu03.github.io/toss-deals/img/360d078b33_720.jpg",
 "link": "https://toss.shopping/_m/jl2UvdVz",
-"seen": "2026-11-30"
+"seen": "2026-12-01"
 },
 {
 "id": "14557a4a54",
@@ -6843,9 +6906,9 @@
 "name": "크리스찬딘 포 옴므 오드퍼퓸, 어반시크, 50ml, 1개",
 "price": 8810,
 "rating": 4.5,
-"reviews": 1378,
+"reviews": 1388,
 "tags": [
-"29",
+"27",
 "10ml당 1,762원",
 "오늘출발",
 "오 드 퍼퓸 1위"
@@ -6854,25 +6917,25 @@
 "sec": [],
 "img": "https://hanyoungsu03.github.io/toss-deals/img/a18384eeec_720.jpg",
 "link": "https://toss.shopping/_m/XovJVIrt",
-"seen": "2026-11-30"
+"seen": "2026-12-01"
 },
 {
 "id": "5477cabd7c",
 "name": "포켓몬스터 모션감지 센서등 무드등, 메타몽",
-"price": 14800,
+"price": 18900,
 "rating": 4.8,
-"reviews": 76,
+"reviews": 82,
 "tags": [
-"21",
+"19",
 "내일도착",
 "늦으면보상",
 "베스트판매자"
 ],
-"cat": "자동차용품",
+"cat": "가전/디지털",
 "sec": [],
 "img": "https://hanyoungsu03.github.io/toss-deals/img/5477cabd7c_720.jpg",
 "link": "https://toss.shopping/_m/dsTlN66g",
-"seen": "2026-11-30"
+"seen": "2026-12-01"
 },
 {
 "id": "865c6b8c39",
@@ -6895,19 +6958,19 @@
 {
 "id": "0c6a89009e",
 "name": "부강의료기 카본 탄소매트, 헤링본패턴, 대형, 135x180cm, 1개",
-"price": 32292,
+"price": 33900,
 "rating": 4.8,
-"reviews": 18,
+"reviews": 19,
 "tags": [
-"28",
+"29",
 "내일도착",
 "늦으면보상"
 ],
-"cat": "가구/홈데코",
+"cat": "가전/디지털",
 "sec": [],
 "img": "https://hanyoungsu03.github.io/toss-deals/img/0c6a89009e_720.jpg",
 "link": "https://toss.shopping/_m/TKhrseff",
-"seen": "2026-11-30"
+"seen": "2026-12-01"
 },
 {
 "id": "4a95691b96",
@@ -6979,6 +7042,268 @@
 ],
 "img": "https://hanyoungsu03.github.io/toss-deals/img/5e326b8b7f_720.jpg",
 "link": "https://toss.shopping/_m/jTuh9EOf",
+"seen": "2026-12-01"
+},
+{
+"id": "885f11157b",
+"name": "웨이크비 콜드브루 원액 브라질 세하도, 1L, 1병",
+"price": 6200,
+"rating": 4.8,
+"reviews": 5718,
+"tags": [
+"선착순특가",
+"내일도착",
+"늦으면보상",
+"베스트판매자"
+],
+"cat": "생활용품",
+"sec": [
+"today"
+],
+"img": "https://hanyoungsu03.github.io/toss-deals/img/885f11157b_720.jpg",
+"link": "https://toss.shopping/_m/N6axkqqD",
+"seen": "2026-12-01"
+},
+{
+"id": "2a776415f6",
+"name": "동원샘물 생수, 라벨랜덤, 2L, 6개",
+"price": 3480,
+"rating": 4.7,
+"reviews": 2066,
+"tags": [
+"선착순특가",
+"지금 30일 내 최저가예요",
+"오늘출발"
+],
+"cat": "식품",
+"sec": [
+"today"
+],
+"img": "https://hanyoungsu03.github.io/toss-deals/img/2a776415f6_720.jpg",
+"link": "https://toss.shopping/_m/fkiDy8ar",
+"seen": "2026-12-01"
+},
+{
+"id": "588bff5977",
+"name": "서가팜 난각번호1번 무항생제 유정란, 40구, 1박스",
+"price": 19900,
+"rating": 4.7,
+"reviews": 1918,
+"tags": [
+"선착순특가",
+"지금 30일 내 최저가예요",
+"오늘출발"
+],
+"cat": "식품",
+"sec": [
+"today"
+],
+"img": "https://hanyoungsu03.github.io/toss-deals/img/588bff5977_720.jpg",
+"link": "https://toss.shopping/_m/zL9PEBme",
+"seen": "2026-12-01"
+},
+{
+"id": "fb4829641d",
+"name": "쵱선생 구룡포 햇 과메기 + 해초 세트, 10마리/20쪽, 1세트",
+"price": 24900,
+"rating": 4.6,
+"reviews": 1085,
+"tags": [
+"선착순특가",
+"지금 30일 내 최저가예요",
+"오늘출발",
+"베스트판매자"
+],
+"cat": "생활용품",
+"sec": [
+"today"
+],
+"img": "https://hanyoungsu03.github.io/toss-deals/img/fb4829641d_720.jpg",
+"link": "https://toss.shopping/_m/5acqVY7C",
+"seen": "2026-12-01"
+},
+{
+"id": "6e7dc93c7c",
+"name": "잘말려 단단한 최상급 무안 일반양파, 소, 5kg, 1박스",
+"price": 6910,
+"rating": 4.5,
+"reviews": 10671,
+"tags": [
+"선착순특가",
+"지금 30일 내 최저가예요",
+"오늘출발"
+],
+"cat": "식품",
+"sec": [
+"best",
+"today"
+],
+"img": "https://hanyoungsu03.github.io/toss-deals/img/6e7dc93c7c_720.jpg",
+"link": "https://toss.shopping/_m/PZtulOHa",
+"seen": "2026-12-01"
+},
+{
+"id": "05f6f1bbb4",
+"name": "럭키푸드 한우 차돌양지 덩어리, 1++, 200g, 2개",
+"price": 25900,
+"rating": 4.6,
+"reviews": 73,
+"tags": [
+"선착순특가",
+"오늘출발"
+],
+"cat": "생활용품",
+"sec": [
+"today"
+],
+"img": "https://hanyoungsu03.github.io/toss-deals/img/05f6f1bbb4_720.jpg",
+"link": "https://toss.shopping/_m/nrmjHDEi",
+"seen": "2026-12-01"
+},
+{
+"id": "a40751d376",
+"name": "반할만떡 당면만두, 420g, 4개",
+"price": 11900,
+"rating": 4.6,
+"reviews": 10135,
+"tags": [
+"30% 특가",
+"내일도착",
+"늦으면보상",
+"베스트판매자"
+],
+"cat": "식품",
+"sec": [
+"best"
+],
+"img": "https://hanyoungsu03.github.io/toss-deals/img/a40751d376_720.jpg",
+"link": "https://toss.shopping/_m/D5F5r66x",
+"seen": "2026-12-01"
+},
+{
+"id": "0880d2ca06",
+"name": "집드리 질레트 호환 5중날 면도기 세트, 면도기 1개 + 면도날 12개, 1세트",
+"price": 8500,
+"rating": 4.1,
+"reviews": 1043,
+"tags": [
+"61% 특가",
+"오늘출발"
+],
+"cat": "생활용품",
+"sec": [
+"best"
+],
+"img": "https://hanyoungsu03.github.io/toss-deals/img/0880d2ca06_720.jpg",
+"link": "https://toss.shopping/_m/RDeUb7Nk",
+"seen": "2026-12-01"
+},
+{
+"id": "f7586ae480",
+"name": "맛꾼 구운란, 대란, 60구, 1개",
+"price": 18900,
+"rating": 4.6,
+"reviews": 4194,
+"tags": [
+"7",
+"내일도착",
+"늦으면보상",
+"베스트판매자"
+],
+"cat": "식품",
+"sec": [],
+"img": "https://hanyoungsu03.github.io/toss-deals/img/f7586ae480_720.jpg",
+"link": "https://toss.shopping/_m/xtHHssb6",
+"seen": "2026-12-01"
+},
+{
+"id": "e406aa5635",
+"name": "살림백서 퓨어 마이크로 휩 클렌징폼, 230ml, 4개",
+"price": 11900,
+"rating": 4.6,
+"reviews": 1167,
+"tags": [
+"29",
+"10ml당 130원",
+"내일도착",
+"늦으면보상"
+],
+"cat": "뷰티",
+"sec": [],
+"img": "https://hanyoungsu03.github.io/toss-deals/img/e406aa5635_720.jpg",
+"link": "https://toss.shopping/_m/JXqqwBZ7",
+"seen": "2026-12-01"
+},
+{
+"id": "f868f6a172",
+"name": "마더스홈 매일 빨아쓰는 피그먼트 순면 베개커버, 밴드형, 핑크, 50x70cm, 2개",
+"price": 13900,
+"rating": 4.7,
+"reviews": 129,
+"tags": [
+"16",
+"지금 30일 내 최저가예요",
+"1개당 6,950원",
+"오늘출발"
+],
+"cat": "가전/디지털",
+"sec": [],
+"img": "https://hanyoungsu03.github.io/toss-deals/img/f868f6a172_720.jpg",
+"link": "https://toss.shopping/_m/VI4unNp9",
+"seen": "2026-12-01"
+},
+{
+"id": "26aa2ea4fd",
+"name": "소하임 통세탁 사계절 양면 극세사 토퍼, 챠콜그레이, Q, 1개",
+"price": 31030,
+"rating": 4.7,
+"reviews": 3,
+"tags": [
+"30",
+"지금 30일 내 최저가예요",
+"내일도착",
+"늦으면보상"
+],
+"cat": "가전/디지털",
+"sec": [],
+"img": "https://hanyoungsu03.github.io/toss-deals/img/26aa2ea4fd_720.jpg",
+"link": "https://toss.shopping/_m/jkUUHx42",
+"seen": "2026-12-01"
+},
+{
+"id": "53edb99054",
+"name": "뉴포츠 쿨링 냉감 아이스 베개커버, 그레이, 45x70cm, 2개",
+"price": 6999,
+"rating": 4.1,
+"reviews": 210,
+"tags": [
+"27",
+"지금 30일 내 최저가예요",
+"1개당 3,500원",
+"오늘출발"
+],
+"cat": "가전/디지털",
+"sec": [],
+"img": "https://hanyoungsu03.github.io/toss-deals/img/53edb99054_720.jpg",
+"link": "https://toss.shopping/_m/3AeRRL37",
+"seen": "2026-12-01"
+},
+{
+"id": "5765c80769",
+"name": "무압박 수면양말, 4종, Free, 2세트",
+"price": 16900,
+"rating": 4.8,
+"reviews": 18,
+"tags": [
+"20",
+"1개당 2,113원",
+"내일도착",
+"늦으면보상"
+],
+"cat": "패션의류잡화",
+"sec": [],
+"img": "https://hanyoungsu03.github.io/toss-deals/img/5765c80769_720.jpg",
+"link": "https://toss.shopping/_m/9U8e7Nnh",
 "seen": "2026-12-01"
 }
 ]
